@@ -12,7 +12,7 @@ Beginners are welcome!
    ```
 3. Create a branch:
    ```bash
-   git switch -c fix-cout
+   git switch -c fix-cpp
    ```
 4. Fix the mistakes in **one file**.
 5. Test it:
