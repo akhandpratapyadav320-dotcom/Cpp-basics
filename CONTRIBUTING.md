@@ -16,6 +16,7 @@ Beginners are welcome!
    ```
 4. Fix the mistakes in **one file**.
 5. Test it:
+   For First File
    ```bash
    g++ 01-cout.cpp -o 01-cout
    ./01-cout
