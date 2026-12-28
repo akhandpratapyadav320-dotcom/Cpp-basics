@@ -13,17 +13,17 @@ void greet() {
     cout << "Hello from a function!" << endl;
 }
 
-void add(int a, int b) {
+int add(int a, int b) {
     return a + b;
 }
 
 int square(int n) {
-    n * n;
+    return n * n;
 }
 
 int main() {
-    greet;
-    cout << "4 + 6 = " << add(4) << endl;
+    greet();
+    cout << "4 + 6 = " << add(4,6) << endl;
     cout << "Square of 5 = " << square(5) << endl;
     return 0;
 }
