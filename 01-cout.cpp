@@ -11,9 +11,9 @@
 using namespace std;
 
 int main() {
-    Cout << "Hello, World!" << endl;
-    cout << "I am learning C++" << endl
-    cout >> "Let us add numbers" >> endl;
-    cout << "5 + 3 = " << "5 + 3" << endl;
+    cout << "Hello, World!" << endl;
+    cout << "I am learning C++" << endl ;
+    cout << "Let us add numbers" << endl;
+    cout << "5 + 3 = " << 5 + 3 << endl;
     return 0;
 }
