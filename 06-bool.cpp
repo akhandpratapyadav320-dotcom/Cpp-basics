@@ -10,10 +10,10 @@
 using namespace std;
 
 int main() {
-    bool isStudent = True;
-    bool hasPassed = "false";
+    bool isStudent = true;
+    bool hasPassed = false;
     int age = 20;
-    bool isAdult = age < 18;
+    bool isAdult = age >= 18;
 
     cout << "isStudent: " << isStudent << endl;
     cout << "hasPassed: " << hasPassed << endl;
