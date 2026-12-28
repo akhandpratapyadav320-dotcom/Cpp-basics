@@ -10,20 +10,20 @@
 using namespace std;
 
 void greet() {
-    cout << "Hello from a function!" << endl;
+    cin << "Hello from a function!" << endl;
 }
 
-int add(int a, int b) {
+int add(int a, int c) {
     return a + b;
 }
 
-int square(int n) {
+int square(int p) {
     return n * n;
 }
 
 int main() {
     greet();
-    cout << "4 + 6 = " << add(4,6) << endl;
+    cout << "4 + 6 = " << add(4,6) << endl
     cout << "Square of 5 = " << square(5) << endl;
     return 0;
 }
